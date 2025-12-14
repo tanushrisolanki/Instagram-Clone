@@ -1,4 +1,4 @@
-Instagram Clone (MERN Stack) : 
+**Instagram Clone (MERN Stack) : **
 
 A social media application built with the MERN stack (MongoDB, Express, React, Node.js) designed to mimic the core features of Instagram, including user authentication, posting, liking, commenting, and user profiles.
 
